@@ -1,0 +1,20 @@
+{
+  "data_points": [
+    "Name of Project",
+    "Claim/Strength (mg/tablet)",
+    "Batch Number",
+    "Media",
+    "Volume of Medium",
+    "Apparatus",
+    "Rotational speed",
+    "1 hr",
+    "1.5 hr",
+    "2 hr",
+    "2.5 hr",
+    "3 hr",
+    "4 hr",
+    "5 hr",
+    "6 hr",
+    "8 hr"
+  ]
+}
